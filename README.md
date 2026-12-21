@@ -20,7 +20,7 @@ El modelo base, una regresión logística sobre TF-IDF, logra **94,6 % de accura
 ## Cómo correrlo
 
 ```bash
-pip install pandas numpy scikit-learn matplotlib seaborn wordcloud textblob spacy torch
+pip install pandas numpy scikit-learn matplotlib seaborn textblob spacy torch
 python -m spacy download en_core_web_sm
 jupyter notebook analisis_sentimiento_tripadvisor.ipynb
 ```
